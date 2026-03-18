@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Modernizer.Cli": {
+      "commandName": "Project",
+      "commandLineArgs": "analyze \"path/to/YourSolution.sln\" --out out"
+    }
+  }
+}

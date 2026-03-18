@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>modernizer</AssemblyName>
+    <RootNamespace>Modernizer.Cli</RootNamespace>
+
+    <!-- dotnet global tool packaging -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>modernizer</ToolCommandName>
+
+    <!-- NuGet package metadata -->
+    <PackageId>Modernizer.Cli</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Andrew Mnikh</Authors>
+    <Description>A CLI tool that scans .NET Framework solutions with Roslyn and generates an HTML migration report with effort estimates. Covers ~70 detection rules across WCF, WebForms, MVC5, Web API 2, EF6, System.Web, configuration, threading, and more. Runs fully locally — nothing leaves your machine.</Description>
+    <PackageTags>dotnet;migration;roslyn;analysis;netframework;modernization;cli</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/AndrewMn123/modernizer</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/AndrewMn123/modernizer</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Copyright © 2026 Andrew Mnikh</Copyright>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+  </PropertyGroup>
+
+  <!-- Include README in the NuGet package -->
+  <ItemGroup>
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Build.Locator" Version="1.10.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Modernizer.Core\Modernizer.Core.csproj" />
+  </ItemGroup>
+
+</Project>
