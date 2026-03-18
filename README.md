@@ -119,7 +119,7 @@ An 87-project solution scans in ~30 seconds.
 ## Building from Source
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/modernizer
+git clone https://github.com/AndrewMn123/modernizer
 cd modernizer
 dotnet build
 dotnet run --project Modernizer.Cli -- analyze path/to/YourSolution.sln
